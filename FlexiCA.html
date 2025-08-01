@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Responsive Layout</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      padding: 10px;
+    }
+
+    header, nav, footer {
+      background-color: #ddd;
+      text-align: center;
+      padding: 10px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background-color: #bbb;
+    }
+
+    .main {
+      display: flex;
+      flex: 1;
+      margin: 10px 0;
+      gap: 10px;
+    }
+
+    aside.left, aside.right {
+      width: 20%;
+      background-color: #f4a460;
+      padding: 10px;
+    }
+
+    .content {
+      flex: 1;
+      background-color: #eee;
+      padding: 10px;
+    }
+
+    footer {
+      background-color: #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+
+    /* Responsive Layout */
+    @media (max-width: 768px) {
+      .main {
+        flex-direction: column;
+      }
+
+      aside.left, aside.right {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>I'm Header</header>
+    
+    <nav>
+      <div>Home</div>
+      <div>Products</div>
+      <div>Contacts</div>
+    </nav>
+
+    <div class="main">
+      <aside class="left">I'm Left sidebar</aside>
+      <div class="content">
+        Symbiosis Institute Of Technology, Nagpur.....
+      </div>
+      <aside class="right">I'm Right sidebar</aside>
+    </div>
+
+    <footer>I'm Footer</footer>
+  </div>
+</body>
+</html>
